@@ -56,9 +56,12 @@ experiments/
 * **`video.mp4`**: Annotated video feed with detection box and track-path, along with performance stats.
 * **`trajectory.csv`**: Comma-separated values containing frame number, time, x_pixel and y_pixel of center, detection confidence.
 
+## Demo Video
 
+[![Motion Tracking with YOLO Demo](experiments/2026-12-18_11-31-30_367626/video_thumbnail.png)](https://streaming.cpp.edu/media/t/1_ckr6ergg "Watch Example Clip")
 
-https://github.com/user-attachments/assets/e0ffab0f-a809-4790-841d-9edd7831d52b
+*Click the image above to watch the [Motion Tracking with YOLO Demo](https://streaming.cpp.edu/media/t/1_ckr6ergg) on Cal Poly Pomona Streaming.*
+
 
 <img width="640" height="480" alt="plot_ball_detections_in_pixel_coords" src="https://github.com/user-attachments/assets/77a99ed7-2e53-458e-a4b4-ffc1b892255e" />
 
